@@ -18,7 +18,7 @@ export const MINIBOX_PROMPT_SECTION = "minibox";
 
 const SECTION_TEXT = [
     "A minimal write sandbox is active. File writes outside the current project directory may be blocked or require user confirmation. sudo is blocked and will fail.",
-    "Temporary directories are writable. Additional allowed paths are configured in ~/.pi/agent/minibox.json.",
+    "Temporary and work dirs are always writable; common tool dirs (~/.cache, ~/.local, ~/.npm, etc.) usually are. Additional allowed paths are configured in ~/.pi/agent/minibox.json.",
     "If you cannot complete the task within these limits, stop and explain what was blocked. Do not bypass the sandbox. The user can disable the sandbox if necessary.",
 ].join("\n");
 
